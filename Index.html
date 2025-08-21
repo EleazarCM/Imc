@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style/style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <title>Calculadora IMC</title>
+  </head>
+  <body>
+    
+    <div class="container">
+      <h2>Calculadora IMC</h2> 
+      
+      <form id="forma">
+            <div class="mb-3">
+                <label for="OperandoAL">Altura (Mt)</label>
+                <input type="number" class = "form-control" placeholder="Ingrese su altura en metros" id="OperandoAL">
+                <label for="OperandoP">Peso (kg)</label>
+                <input type="number" class = "form-control" placeholder="Ingrese su peso en kilos" id="OperandoP">
+            </div>  
+        </form>
+        
+        <div class="botones">
+            <button id="calcular" type="button" onclick="CalcuarMasa()" >Calcular</button> 
+
+            <button id="reiniciar" type="button" onclick="Reinicio()" >Reinicar</button> 
+        </div>
+        <br><br>
+    
+     <div id ="divResultado">Resultado</div>
+
+                        
+        <div class="imc-indicador">
+        <!-- Barra -->
+            <div class="barra">
+            <div class="bajo"></div>
+            <div class="normal"></div>
+            <div class="sobrepeso"></div>
+            <div class="obesidad"></div>
+        </div>
+
+        <!-- Texto debajo -->
+        <div class="etiquetas">
+            <div>
+                <strong>Bajo</strong><br><span>18.5</span>
+            </div>
+            <div>
+                <strong>Normal</strong><br><span>18.5-25</span>
+            </div>
+            <div>
+                <strong>Sobrepeso</strong><br><span>25-30</span>
+            </div>
+            <div>
+            <strong>Obesidad</strong><br><span>≥30</span>
+            </div>
+            </div>
+        </div>
+
+    </div>
+
+    
+
+
+        
+
+
+
+
+
+   <Script src ="JS/app.js"></Script>
+  </body>
+</html>
